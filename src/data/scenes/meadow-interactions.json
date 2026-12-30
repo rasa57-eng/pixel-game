@@ -1,0 +1,67 @@
+[
+  {
+    "id": "story-board",
+    "label": "Papan Cerita",
+    "promptText": "Baca Papan Cerita",
+    "x": 205,
+    "y": 960,
+    "radius": 92,
+    "trigger": "both",
+    "allowedCharacters": ["male", "female"],
+    "allowedStates": ["idle", "walking"],
+    "eventName": "board:inspect",
+    "payload": { "section": "story" }
+  },
+  {
+    "id": "cottage-door",
+    "label": "Pintu Cottage",
+    "promptText": "Sapa di Cottage",
+    "x": 350,
+    "y": 960,
+    "radius": 95,
+    "trigger": "both",
+    "allowedCharacters": ["male", "female"],
+    "allowedStates": ["idle", "walking"],
+    "eventName": "portal:open",
+    "payload": { "target": "couple-info" }
+  },
+  {
+    "id": "mailbox-rsvp",
+    "label": "Kotak Pos",
+    "promptText": "Periksa Kotak Pos",
+    "x": 465,
+    "y": 960,
+    "radius": 78,
+    "trigger": "both",
+    "allowedCharacters": ["male", "female"],
+    "allowedStates": ["idle", "walking"],
+    "eventName": "mailbox:open",
+    "payload": { "target": "rsvp-slot" }
+  },
+  {
+    "id": "receptionist-npc",
+    "label": "Resepsionis",
+    "promptText": "Sapa Resepsionis",
+    "x": 670,
+    "y": 960,
+    "radius": 92,
+    "trigger": "both",
+    "allowedCharacters": ["male", "female"],
+    "allowedStates": ["idle", "walking"],
+    "eventName": "npc:talk",
+    "payload": { "npc": "receptionist" }
+  },
+  {
+    "id": "glasshouse-gate",
+    "label": "Rumah Kaca",
+    "promptText": "Lihat Rumah Kaca",
+    "x": 830,
+    "y": 960,
+    "radius": 96,
+    "trigger": "both",
+    "allowedCharacters": ["male", "female"],
+    "allowedStates": ["idle", "walking"],
+    "eventName": "gallery:open",
+    "payload": { "target": "glasshouse" }
+  }
+]

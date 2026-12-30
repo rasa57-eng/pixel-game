@@ -1,0 +1,96 @@
+{
+  "quote": {
+    "openingLine": "[Salam / Bismillah Pembuka]",
+    "body": "[Masukkan kutipan pernikahan atau ayat pilihan Anda di file wedding-data.json]",
+    "source": "[Sumber Kutipan]"
+  },
+  "couple": {
+    "groom": {
+      "fullName": "[Nama Lengkap Mempelai Pria]",
+      "nickname": "[Panggilan Pria]",
+      "bio": "[Biodata singkat mempelai pria]",
+      "parents": "Putra dari [Nama Ayah Pria] & [Nama Ibu Pria]",
+      "photoUrl": null
+    },
+    "bride": {
+      "fullName": "[Nama Lengkap Mempelai Wanita]",
+      "nickname": "[Panggilan Wanita]",
+      "bio": "[Biodata singkat mempelai wanita]",
+      "parents": "Putri dari [Nama Ayah Wanita] & [Nama Ibu Wanita]",
+      "photoUrl": null
+    }
+  },
+  "defaultGuest": {
+    "slug": "tamu-undangan",
+    "displayName": "Tamu Undangan",
+    "greetingPrefix": "Kepada Yth. Bapak/Ibu/Saudara/i",
+    "status": "pending"
+  },
+  "events": [
+    {
+      "id": "akad",
+      "title": "Akad Nikah",
+      "dateIso": "",
+      "dateLabel": "[Hari, Tanggal Akad]",
+      "timeLabel": "[Jam Mulai – Selesai]",
+      "timezone": "WIB",
+      "venueName": "[Nama Gedung / Masjid]",
+      "address": "[Alamat Lengkap Lokasi Akad]",
+      "mapsUrl": "https://maps.google.com/?q=Indonesia",
+      "notes": "[Catatan dresscode / kehadiran bila ada]"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi Pernikahan",
+      "dateIso": "",
+      "dateLabel": "[Hari, Tanggal Resepsi]",
+      "timeLabel": "[Jam Mulai – Selesai]",
+      "timezone": "WIB",
+      "venueName": "[Nama Venue Resepsi]",
+      "address": "[Alamat Lengkap Lokasi Resepsi]",
+      "mapsUrl": "https://maps.google.com/?q=Indonesia",
+      "notes": "[Catatan parkir / akses venue]"
+    }
+  ],
+  "countdownTargetIso": null,
+  "story": [
+    {
+      "id": "ch-1",
+      "order": 1,
+      "period": "[Tahun / Bulan]",
+      "title": "Pertemuan Pertama",
+      "narrative": "[Ceritakan awal pertemuan kalian di sini]",
+      "assetHint": "story-board"
+    },
+    {
+      "id": "ch-2",
+      "order": 2,
+      "period": "[Tahun / Bulan]",
+      "title": "Tumbuh Bersama",
+      "narrative": "[Ceritakan momen penting perjalanan bersama]",
+      "assetHint": "bridge-wooden"
+    },
+    {
+      "id": "ch-3",
+      "order": 3,
+      "period": "[Tahun / Bulan]",
+      "title": "Menuju Hari Bahagia",
+      "narrative": "[Ceritakan momen lamaran dan persiapan pernikahan]",
+      "assetHint": "cottage-main"
+    }
+  ],
+  "gifts": [
+    {
+      "id": "gift-1",
+      "provider": "[Nama Bank / E-Wallet]",
+      "accountName": "[Atas Nama Pemilik Rekening]",
+      "accountNumber": "[0000-0000-0000]"
+    }
+  ],
+  "gallery": [
+    { "id": "gal-1", "caption": "[Foto / Ilustrasi Prewedding 1]", "assetKey": "cottage-main" },
+    { "id": "gal-2", "caption": "[Foto / Ilustrasi Prewedding 2]", "assetKey": "glasshouse-main" },
+    { "id": "gal-3", "caption": "[Foto / Ilustrasi Prewedding 3]", "assetKey": "bridge-wooden" }
+  ],
+  "closingMessage": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu."
+}
